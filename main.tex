@@ -32,8 +32,9 @@
   \textit{\small Tech Stack: #3}
 }
 
-\newcommand{\internalProjectHeader}[2]{
-  \item \textbf{#1} \hfill \small\textit{#2}
+\newcommand{\internalProjectHeader}[3]{
+  \item \textbf{#1} \hfill \small\textit{#2} \\
+  \textit{\small Tech Stack: #3}
 }
 
 \newcommand{\subListStart}{\begin{itemize}[leftmargin=0.18in, nosep, topsep=1pt]}
@@ -136,19 +137,22 @@
     \item Integrated \textbf{Dittofeed} for automated email workflows (reducing manual reply overhead) and \textbf{Reoon Email Verifier} to block fake signups and protect company resources.
   \subListEnd
 
-  \companyProjectHeader{Instaplug}{Logicwind}{Node.js, APIs}{https://instaplug.app/}
+  \companyProjectHeader{Instaplug}{Logicwind}{Node.js, GraphQL, PostgreSQL (Sequelize), Meta Graph API}{https://instaplug.app/}
   \subListStart
-    \item Built \textbf{4+ APIs}, migrated package versions to prevent runtime crashes, and resolved production bugs.
+    \item Built \textbf{4+ GraphQL APIs} backed by \textbf{PostgreSQL (Sequelize)} and \textbf{Meta Graph API} to power Instagram feed/media sync, token refresh workflows, and webhooks.
+    \item Migrated deprecated dependencies and Meta Graph API integrations ahead of version deprecation to prevent runtime crashes, and resolved production bugs.
   \subListEnd
 
-  \companyProjectHeader{meelTe}{meelTe}{Next.js, SEO}{https://meelte.com/}
+  \companyProjectHeader{meelTe}{meelTe}{Next.js, Firebase, GCP, REST APIs, SEO}{https://meelte.com/}
   \subListStart
-    \item Built and deployed the company website from scratch with dynamic \textbf{Next.js} rendering for SEO.
+    \item Built and deployed the company website from scratch by migrating from Flutter Web to dynamic \textbf{Next.js} SSR, improving load performance, search indexing, and organic traffic.
+    \item Integrated \textbf{REST APIs}, \textbf{Firebase} (Firestore, Auth, Storage), and \textbf{GCP} hosting/cloud services for scalable backend and content delivery.
   \subListEnd
 
-  \internalProjectHeader{DMS -- Internal Document Management System}{meelTe (Internal)}
+  \internalProjectHeader{DMS -- Internal Document Management System}{meelTe (Internal)}{React, Node.js (Modular Monolith)}
   \subListStart
-    \item Built internal document management tools to streamline team document workflows and organization.
+    \item Architected an internal document management platform with a \textbf{React} frontend and \textbf{Node.js} modular monolith backend.
+    \item Implemented document upload and storage, full-text search/tagging, role-based access control (\textbf{RBAC}), approval workflows, and version history.
   \subListEnd
 
 \end{itemize}
