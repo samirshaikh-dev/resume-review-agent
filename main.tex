@@ -27,6 +27,15 @@
   \textit{\small Tech Stack: #2}
 }
 
+\newcommand{\companyProjectHeader}[4]{
+  \item \textbf{\href{#4}{#1}} \hfill \small\textit{#2} \textbar\ \href{#4}{Live} \\
+  \textit{\small Tech Stack: #3}
+}
+
+\newcommand{\internalProjectHeader}[2]{
+  \item \textbf{#1} \hfill \small\textit{#2}
+}
+
 \newcommand{\subListStart}{\begin{itemize}[leftmargin=0.18in, nosep, topsep=1pt]}
 \newcommand{\subListEnd}{\end{itemize}\vspace{2pt}}
 
@@ -114,17 +123,32 @@
     \item Developed a dual-portal dashboard in Next.js with HTTP Long Polling for sub-second ticket status synchronization; instrumented system health using \textbf{Docker Compose, Prometheus, and Grafana}.
   \subListEnd
 
-  \projectHeader{Job Application Automation Platform}{Node.js, TypeScript, Express, BullMQ, Redis, MongoDB, Docker, Resend}{https://lnkd.in/d9G8PjzH}{https://lnkd.in/d9G8PjzH}
+  \companyProjectHeader{EeasyJobs}{Xira Infotech}{Next.js, React, Node.js, Express, PostgreSQL, RBAC, Payment Gateway}{https://eeasyjobs.com/}
   \subListStart
-    \item Architected a distributed job-application dispatch engine using a pluggable provider abstraction (Strategy pattern), enabling seamless transport switching between \textbf{SMTP} and HTTP-based \textbf{Resend API}.
-    \item Designed asynchronous background queues via \textbf{BullMQ and Redis}, decoupling batch ingestion from email delivery latency and implementing granular failure tracking to isolate errors without aborting batches.
-    \item Instrumented end-to-end observability with structured logging, correlated Request IDs, and latency health checks; containerized \textbf{MongoDB and Redis} via \textbf{Docker} for isolated local testing.
+    \item Owned end-to-end delivery of a dynamic job portal—from \textbf{PostgreSQL} schema design through \textbf{Next.js/React} UI—covering job listings, advanced search and filtering, resume management, and application tracking.
+    \item Built \textbf{REST APIs}, secure \textbf{RBAC}, and admin dashboards giving internal teams direct control over listings, applications, and users; integrated real-time notifications and payment gateway workflows.
+    \item Continuously profiled and refactored backend architecture and REST APIs to keep response times low as the feature surface grew.
   \subListEnd
 
-  \projectHeader{Eventify -- Full-Stack Event Management Platform}{React, Node.js, Express, MongoDB, GraphQL (Apollo), Tailwind CSS, JWT}{https://github.com/samirshaikh-dev/eventify}{https://samir-portfolio-dev.vercel.app/projects/eventify}
+  \companyProjectHeader{Appsonair}{Logicwind}{Node.js, GraphQL, Dittofeed, Reoon Email Verifier}{https://www.appsonair.com/}
   \subListStart
-    \item Architected a full-stack event platform supporting role-based user authentication (JWT, bcrypt, OTP verification) and automated transactional emails via Nodemailer.
-    \item Implemented hybrid REST and GraphQL endpoints backed by MongoDB/Mongoose with connection pooling and Zod runtime schema validation.
+    \item Built \textbf{6+ production APIs} serving \textbf{100K+ monthly users}; contributed to \textbf{multi-currency payment} integration and resolved customer support tickets.
+    \item Integrated \textbf{Dittofeed} for automated email workflows (reducing manual reply overhead) and \textbf{Reoon Email Verifier} to block fake signups and protect company resources.
+  \subListEnd
+
+  \companyProjectHeader{Instaplug}{Logicwind}{Node.js, APIs}{https://instaplug.app/}
+  \subListStart
+    \item Built \textbf{4+ APIs}, migrated package versions to prevent runtime crashes, and resolved production bugs.
+  \subListEnd
+
+  \companyProjectHeader{meelTe}{meelTe}{Next.js, SEO}{https://meelte.com/}
+  \subListStart
+    \item Built and deployed the company website from scratch with dynamic \textbf{Next.js} rendering for SEO.
+  \subListEnd
+
+  \internalProjectHeader{DMS -- Internal Document Management System}{meelTe (Internal)}
+  \subListStart
+    \item Built internal document management tools to streamline team document workflows and organization.
   \subListEnd
 
 \end{itemize}
