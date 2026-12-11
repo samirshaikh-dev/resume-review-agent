@@ -27,14 +27,6 @@
   \textit{\small Tech Stack: #2}
 }
 
-\newcommand{\companyProjectHeader}[4]{
-  \item \textbf{\href{#4}{#1}} \hfill \small\textit{#2} \textbar\ \href{#4}{Live}
-}
-
-\newcommand{\internalProjectHeader}[3]{
-  \item \textbf{#1} \hfill \small\textit{#2}
-}
-
 \newcommand{\subListStart}{\begin{itemize}[leftmargin=0.18in, nosep, topsep=1pt]}
 \newcommand{\subListEnd}{\end{itemize}\vspace{2pt}}
 
@@ -85,26 +77,24 @@
 
   \experienceHeader{Software Engineer}{Oct 2026 -- Present}{\href{https://meelte.com/}{meelTe}}{Remote (Full-Time)}
   \subListStart
-    \item \textbf{Next.js Migration \& SEO:} Migrated the existing Flutter web application to a dynamic \textbf{Next.js} architecture to enable server-side rendering and improve search engine discoverability.
-    \item \textbf{Internal Tooling:} Built internal document management tools to streamline team workflows, document organization, and operational efficiency.
-    \item \textbf{SEO \& Content Writing:} Authored SEO-optimized blog content to drive organic search traffic and strengthen product visibility.
-    \item \textbf{Promotional Media Scripting:} Wrote promotional reel scripts for meelTe to support product marketing and audience engagement.
+    \item \textbf{Next.js Migration \& Website (\href{https://meelte.com/}{meelTe.com}):} Built and deployed the company website from scratch by migrating from Flutter Web to dynamic \textbf{Next.js} SSR, improving load performance, search indexing, and organic traffic; integrated \textbf{REST APIs}, \textbf{Firebase} (Firestore, Auth, Storage), and \textbf{GCP} services.
+    \item \textbf{Internal Tooling (DMS):} Architected an internal Document Management System using a \textbf{React} frontend and \textbf{Node.js} modular monolith backend with upload/storage, full-text search/tagging, \textbf{RBAC}, approval workflows, and version history.
+    \item \textbf{SEO \& Promotional Content:} Authored SEO-optimized blog content to drive organic search traffic and wrote promotional reel scripts for product marketing and audience engagement.
   \subListEnd
 
   \experienceHeader{Full Stack Developer Intern}{Aug 2026 -- Sep 2026}{\href{https://www.xirainfotech.com/}{Xira Infotech}}{Vapi, India}
   \subListStart
-    \item \textbf{Solo End-to-End Delivery:} Rebuilt a static job board into a dynamic, production-ready full-stack platform within 30 days, taking full ownership from database design to frontend deployment.
-    \item \textbf{Backend Architecture \& DB Design:} Architected normalized PostgreSQL schemas and built 15+ REST API endpoints in Node.js/Express, eliminating hardcoded data and enabling sub-100ms job search queries.
-    \item \textbf{Dynamic Frontend Migration:} Refactored static Next.js pages into dynamic client/server-rendered views, integrating real-time job listings, search filtering, and applicant tracking workflows.
-    \item \textbf{Security \& Monetization:} Implemented JWT-based Role-Based Access Control (RBAC) for candidates and recruiters, custom admin dashboards, and integrated Razorpay payment gateway for job postings.
+    \item \textbf{Solo End-to-End Delivery (\href{https://eeasyjobs.com/}{EeasyJobs}):} Rebuilt a static job board into a dynamic full-stack job portal within 30 days—from \textbf{PostgreSQL} schema design through \textbf{Next.js/React} UI—covering job listings, advanced search/filtering, resume management, and application tracking.
+    \item \textbf{Backend Architecture \& Optimization:} Architected normalized PostgreSQL schemas and 15+ \textbf{Node.js/Express} REST APIs, continuously profiling and refactoring backend architecture to maintain sub-100ms query response times.
+    \item \textbf{Security, Real-Time \& Monetization:} Implemented JWT-based \textbf{RBAC} for candidates and recruiters, custom admin dashboards for internal teams, real-time notifications, and \textbf{Razorpay} payment gateway workflows.
   \subListEnd
 
   \experienceHeader{Backend Developer Intern}{Sep 2025 -- May 2026}{\href{https://www.logicwind.com/}{Logicwind}}{Surat, India}
   \subListStart
-    \item \textbf{Query Optimization \& Caching:} Reduced production GraphQL API latency by \textbf{approx. 30\%} by diagnosing and resolving N+1 resolver queries via \textbf{DataLoader} and implementing a multi-tiered \textbf{Redis caching} layer.
-    \item \textbf{Microservice & Schema Architecture:} Engineered server-side Node.js microservices with Apollo Server; authored modular GraphQL schemas, resolvers, and custom directives for high-concurrency client requests.
-    \item \textbf{Automated Email \& CRM Workflows:} Integrated third-party APIs (Dittofeed, Loops, Reoon Email Verifier) into GraphQL mutation pipelines, automating user onboarding verification and drip campaigns.
-    \item \textbf{Cross-Functional Agile Delivery:} Collaborated with frontend engineers and QA in 2-week Agile sprints; authored API documentation in Postman and diagnosed edge-case production bugs.
+    \item \textbf{Query Optimization \& Microservices:} Reduced production GraphQL API latency by \textbf{approx. 30\%} by resolving N+1 resolver queries via \textbf{DataLoader} and multi-tiered \textbf{Redis} caching; engineered Node.js microservices and modular GraphQL schemas/directives with Apollo Server.
+    \item \textbf{\href{https://www.appsonair.com/}{Appsonair} (100K+ Monthly Users):} Built \textbf{6+ production APIs} serving \textbf{100K+ monthly users}, contributed to \textbf{multi-currency payment} integration, and integrated \textbf{Dittofeed}, \textbf{Loops}, and \textbf{Reoon Email Verifier} into GraphQL pipelines to automate email workflows and block fake signups.
+    \item \textbf{\href{https://instaplug.app/}{Instaplug} \& Meta Graph API:} Built \textbf{4+ GraphQL APIs} backed by \textbf{PostgreSQL (Sequelize)} and \textbf{Meta Graph API} for Instagram feed/media sync, token refresh, and webhooks; migrated deprecated dependencies ahead of API sunsetting to prevent runtime crashes.
+    \item \textbf{Cross-Functional Agile Delivery:} Collaborated with frontend and QA in 2-week Agile sprints; authored Postman API docs, resolved customer support tickets, and diagnosed edge-case production bugs.
   \subListEnd
 
 \end{itemize}
@@ -120,37 +110,6 @@
     \item Built an event-driven microservices backend (6+ services) integrating LLM classification APIs to parse, tag, and prioritize customer support tickets with dynamic SLA scoring.
     \item Designed asynchronous background processing pipelines using \textbf{Redis} and \textbf{BullMQ}, decoupling ticket ingestion from LLM latency to handle burst traffic without request timeouts.
     \item Developed a dual-portal dashboard in Next.js with HTTP Long Polling for sub-second ticket status synchronization; instrumented system health using \textbf{Docker Compose, Prometheus, and Grafana}.
-  \subListEnd
-
-  \companyProjectHeader{EeasyJobs}{Xira Infotech}{Next.js, React, Node.js, Express, PostgreSQL, RBAC, Payment Gateway}{https://eeasyjobs.com/}
-  \subListStart
-    \item Owned end-to-end delivery of a dynamic job portal—from \textbf{PostgreSQL} schema design through \textbf{Next.js/React} UI—covering job listings, advanced search and filtering, resume management, and application tracking.
-    \item Built \textbf{REST APIs}, secure \textbf{RBAC}, and admin dashboards giving internal teams direct control over listings, applications, and users; integrated real-time notifications and payment gateway workflows.
-    \item Continuously profiled and refactored backend architecture and REST APIs to keep response times low as the feature surface grew.
-  \subListEnd
-
-  \companyProjectHeader{Appsonair}{Logicwind}{Node.js, GraphQL, Dittofeed, Reoon Email Verifier}{https://www.appsonair.com/}
-  \subListStart
-    \item Built \textbf{6+ production APIs} serving \textbf{100K+ monthly users}; contributed to \textbf{multi-currency payment} integration and resolved customer support tickets.
-    \item Integrated \textbf{Dittofeed} for automated email workflows (reducing manual reply overhead) and \textbf{Reoon Email Verifier} to block fake signups and protect company resources.
-  \subListEnd
-
-  \companyProjectHeader{Instaplug}{Logicwind}{Node.js, GraphQL, PostgreSQL (Sequelize), Meta Graph API}{https://instaplug.app/}
-  \subListStart
-    \item Built \textbf{4+ GraphQL APIs} backed by \textbf{PostgreSQL (Sequelize)} and \textbf{Meta Graph API} to power Instagram feed/media sync, token refresh workflows, and webhooks.
-    \item Migrated deprecated dependencies and Meta Graph API integrations ahead of version deprecation to prevent runtime crashes, and resolved production bugs.
-  \subListEnd
-
-  \companyProjectHeader{meelTe}{meelTe}{Next.js, Firebase, GCP, REST APIs, SEO}{https://meelte.com/}
-  \subListStart
-    \item Built and deployed the company website from scratch by migrating from Flutter Web to dynamic \textbf{Next.js} SSR, improving load performance, search indexing, and organic traffic.
-    \item Integrated \textbf{REST APIs}, \textbf{Firebase} (Firestore, Auth, Storage), and \textbf{GCP} hosting/cloud services for scalable backend and content delivery.
-  \subListEnd
-
-  \internalProjectHeader{DMS -- Internal Document Management System}{meelTe (Internal)}{React, Node.js (Modular Monolith)}
-  \subListStart
-    \item Architected an internal document management platform with a \textbf{React} frontend and \textbf{Node.js} modular monolith backend.
-    \item Implemented document upload and storage, full-text search/tagging, role-based access control (\textbf{RBAC}), approval workflows, and version history.
   \subListEnd
 
 \end{itemize}
