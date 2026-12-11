@@ -27,6 +27,11 @@
   \textit{\small Tech Stack: #2}
 }
 
+\newcommand{\freelanceProjectHeader}[3]{
+  \item \textbf{\href{#3}{#1}} \hfill \small\textit{Freelance} \textbar\ \href{#3}{Live} \\
+  \textit{\small Tech Stack: #2}
+}
+
 \newcommand{\subListStart}{\begin{itemize}[leftmargin=0.18in, nosep, topsep=1pt]}
 \newcommand{\subListEnd}{\end{itemize}\vspace{2pt}}
 
@@ -64,8 +69,8 @@
   \item \textbf{Languages:} TypeScript, JavaScript (ES6+), SQL, HTML5/CSS3
   \item \textbf{Frontend:} Next.js (App/Pages Router, SSR/SEO), React.js, Redux Toolkit, Context API, Tailwind CSS, shadcn/ui
   \item \textbf{Backend \& APIs:} Node.js, Express.js, GraphQL (Apollo Server/Client), RESTful APIs, WebSockets, Socket.io, Meta Graph API
-  \item \textbf{Databases \& Caching:} PostgreSQL (Prisma, Sequelize), MongoDB (Mongoose), Firebase (Firestore), Redis (Caching \& Session Store)
-  \item \textbf{Cloud \& DevOps:} GCP, Firebase (Auth, Storage, Hosting), Docker, Docker Compose, BullMQ (Task Queues), CI/CD (GitHub Actions), Prometheus, Grafana
+  \item \textbf{Databases \& Caching:} PostgreSQL (Prisma, Sequelize, Neon), MongoDB (Mongoose), Firebase (Firestore), Redis (Caching \& Session Store)
+  \item \textbf{Cloud \& DevOps:} GCP, Firebase (Auth, Storage, Hosting), Cloudinary, Docker, Docker Compose, BullMQ (Task Queues), CI/CD (GitHub Actions), Prometheus, Grafana
   \item \textbf{Architecture \& Practices:} Microservices, Modular Monolith, RBAC, API Rate Limiting, N+1 Optimization, Payment Gateways (Razorpay), Jest, Git/GitHub
 \end{itemize}
 
@@ -110,6 +115,15 @@
     \item Built an event-driven microservices backend (6+ services) integrating LLM classification APIs to parse, tag, and prioritize customer support tickets with dynamic SLA scoring.
     \item Designed asynchronous background processing pipelines using \textbf{Redis} and \textbf{BullMQ}, decoupling ticket ingestion from LLM latency to handle burst traffic without request timeouts.
     \item Developed a dual-portal dashboard in Next.js with HTTP Long Polling for sub-second ticket status synchronization; instrumented system health using \textbf{Docker Compose, Prometheus, and Grafana}.
+  \subListEnd
+
+  \freelanceProjectHeader{United RubCork -- Business Website \& Admin Portal}{Next.js, React, Neon (PostgreSQL), Cloudinary, Dynamic SEO}{https://unitedrubcorkvapi.vercel.app/}
+  \subListStart
+    \item Developed a complete business website using \textbf{Next.js}, replacing the client's existing WordPress site following a brand identity transition from \href{https://www.amcorkindia.com/}{AMCORK Industries} to \href{https://unitedrubcorkvapi.vercel.app/}{United RubCork}.
+    \item Built responsive Landing, About Us, Contact Us, Product, and Blog pages with dynamic content rendering.
+    \item Implemented \textbf{dynamic SEO} with product-specific metadata to improve search engine visibility.
+    \item Developed a custom \textbf{Admin Portal} with CRUD functionality to create, view, update, and delete products and blog posts.
+    \item Implemented a contact enquiry management system that stores customer enquiries and exposes them through the admin portal.
   \subListEnd
 
 \end{itemize}
